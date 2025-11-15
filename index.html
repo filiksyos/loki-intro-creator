@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loki Intro Creator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="input-section">
+      <h1>LOKI INTRO CREATOR</h1>
+      <p class="subtitle">Enter a 4-letter word and watch the magic</p>
+      
+      <div class="controls">
+        <input type="text" id="wordInput" maxlength="4" placeholder="Enter 4 letters" />
+        <button id="createBtn">Create Intro</button>
+      </div>
+      
+      <div class="settings">
+        <label for="speedControl">Animation Speed:</label>
+        <input type="range" id="speedControl" min="100" max="2000" value="900" step="100" />
+        <span id="speedValue">900ms</span>
+      </div>
+    </div>
+
+    <div class="animation-section">
+      <div class="box" id="letterBox">
+        <!-- Letters will be dynamically added here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
