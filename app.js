@@ -96,10 +96,10 @@ document.addEventListener("DOMContentLoaded", function() {
         
         if (letters.length === 0) return;
         
-        // Initial font change
+        // Initial font change - each letter gets its own random font
         changeFonts(letters);
         
-        // Set interval for continuous changes
+        // Set interval for synchronized changes - all letters change at once
         animationInterval = setInterval(() => {
             changeFonts(letters);
         }, currentSpeed);
@@ -113,6 +113,7 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
     function changeFonts(letters) {
+        // Each letter independently picks its own random font
         letters.forEach(letter => {
             const randomFont = fonts[Math.floor(Math.random() * fonts.length)];
             letter.style.fontFamily = randomFont;

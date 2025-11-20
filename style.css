@@ -161,14 +161,14 @@ body {
 }
 
 .input-section h1 {
-  font-size: 3rem;
+  font-size: 2rem;
   margin-bottom: 10px;
   text-shadow: 0 0 20px rgba(245, 245, 245, 0.8);
   letter-spacing: 5px;
 }
 
 .subtitle {
-  font-size: 1.2rem;
+  font-size: 0.9rem;
   opacity: 0.7;
   margin-bottom: 30px;
 }
@@ -186,7 +186,7 @@ body {
   background: #1a1a1a;
   border: 2px solid #444;
   color: #fff;
-  font-size: 2rem;
+  font-size: 1.5rem;
   padding: 15px 25px;
   border-radius: 10px;
   text-align: center;
@@ -206,7 +206,7 @@ body {
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   border: none;
   color: #fff;
-  font-size: 1.2rem;
+  font-size: 1rem;
   padding: 15px 40px;
   border-radius: 10px;
   cursor: pointer;
@@ -233,7 +233,7 @@ body {
 }
 
 .settings label {
-  font-size: 1rem;
+  font-size: 0.8rem;
   opacity: 0.8;
 }
 
@@ -243,7 +243,7 @@ body {
 }
 
 #speedValue {
-  font-size: 1rem;
+  font-size: 0.8rem;
   font-weight: bold;
   color: #667eea;
   min-width: 60px;
@@ -265,43 +265,31 @@ body {
 }
 
 .para {
-  font-size: 15vh;
+  font-size: 45vh;
   font-weight: bolder;
-  text-shadow: 0 0 5px rgba(245, 245, 245, 0.8), 
-               0 0 10px rgba(245, 245, 245, 0.8), 
-               0 0 15px rgba(245, 245, 245, 0.8),
-               0 0 20px rgba(245, 245, 245, 0.6);
+  text-shadow: 0 0 10px rgba(245, 245, 245, 0.8), 
+               0 0 20px rgba(245, 245, 245, 0.8), 
+               0 0 30px rgba(245, 245, 245, 0.8),
+               0 0 40px rgba(245, 245, 245, 0.6);
   transition: font-family 0.1s ease;
-  animation: glow 2s ease-in-out infinite alternate;
+  margin: 0 5px;
+  line-height: 1;
 }
 
-@keyframes glow {
-  from {
-    text-shadow: 0 0 5px rgba(245, 245, 245, 0.8), 
-                 0 0 10px rgba(245, 245, 245, 0.8), 
-                 0 0 15px rgba(245, 245, 245, 0.8);
-  }
-  to {
-    text-shadow: 0 0 10px rgba(245, 245, 245, 1), 
-                 0 0 20px rgba(245, 245, 245, 1), 
-                 0 0 30px rgba(245, 245, 245, 1),
-                 0 0 40px rgba(245, 245, 245, 0.8);
-  }
-}
 
 /* Responsive Design */
 @media (max-width: 768px) {
   .input-section h1 {
-    font-size: 2rem;
+    font-size: 1.5rem;
   }
   
   #wordInput {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     width: 200px;
   }
   
   .para {
-    font-size: 10vh;
+    font-size: 25vh;
   }
   
   .box {
