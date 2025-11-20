@@ -1,5 +1,7 @@
 # 🎬 LOKI Intro Creator
 
+https://github.com/user-attachments/assets/d84ee27d-a159-4237-9bbf-fb606338aa30
+
 Create stunning Loki-style animated intros with rapidly switching fonts! Enter any 4-letter word and watch it transform with the iconic glitchy font-switching effect from the Loki series.
 
 ## ✨ Features
